@@ -1,0 +1,10 @@
+# Contents
+* [Home](https://github.com/Ashengaurd/AGMEnchants/wiki)
+## Setup
+* [Installation](https://github.com/Ashengaurd/AGMEnchants/wiki/Installation)
+## Configuration
+* [Config](https://github.com/Ashengaurd/AGMEnchants/wiki/Configuration-%7C-config.yml)
+* [GUI](https://github.com/Ashengaurd/AGMEnchants/wiki/Configuration-%7C-GUI.yml)
+## Others
+* [Commands](https://github.com/Ashengaurd/AGMEnchants/wiki/Commands)
+* [Permissions](https://github.com/Ashengaurd/AGMEnchants/wiki/Permissions)
