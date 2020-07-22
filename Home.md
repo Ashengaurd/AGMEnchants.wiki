@@ -1,0 +1,2 @@
+![](https://img.techpowerup.org/200721/agmenchants.png)
+Welcome to the AGMEnchants wiki page. Here you can find all instructions, information, and methods which you can use to install and customize the AGMEnchants to best fit your server.
