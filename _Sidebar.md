@@ -8,3 +8,4 @@
 ## Others
 * [Commands](https://github.com/Ashengaurd/AGMEnchants/wiki/Commands)
 * [Permissions](https://github.com/Ashengaurd/AGMEnchants/wiki/Permissions)
+* [Enchantments](https://github.com/Ashengaurd/AGMEnchants/wiki/Enchantments)
