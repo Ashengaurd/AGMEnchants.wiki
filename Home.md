@@ -8,10 +8,5 @@ All enchantments are also downloadable on our [Discord server](https://discord.g
 
 **IMPORTANT:** This plugin only adds enchantments to the server and gives admins access to them with the command. There is no built-in shop for enchantments in this version. Admins should add books to the server Shop, Loots, Crates and etc...
   
-***
 ## Enchantments
-These are all enchantments that are built so far
-* Toxic
-* BeHeading
-* ShadowStrike
-* LifeSteal
+You can find enchantments on this [Page](https://github.com/Ashengaurd/AGMEnchants/wiki/Enchantments)
