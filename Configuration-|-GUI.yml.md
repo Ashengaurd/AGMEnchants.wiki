@@ -26,7 +26,6 @@ Glow: <true/false> (Default: False)         # IF item should glow or not
 ######################################################################
 
 GUI:
-  Title: AGMRanks
   TopBorder:
     Material:
       ID: YELLOW_STAINED_GLASS_PANE
