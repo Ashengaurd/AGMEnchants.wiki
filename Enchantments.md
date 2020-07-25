@@ -34,7 +34,6 @@ Applicable on **SWORDS**
 > Made by Ashenguard#9043
 
 ### Headshot
-Chance to deal critical damage to the opponent.  
-This enchantment won't heal when fighting by Zombies and Skeletons.  
+Chance to deal critical damage to the opponent.   
 Applicable on **BOWS** and **CROSSBOWS**
 > Made by Ashenguard#9043
