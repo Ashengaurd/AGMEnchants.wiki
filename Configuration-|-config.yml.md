@@ -2,6 +2,10 @@
 ## Prefix
 This prefix is used on plugin messaging.  
 > Note: Color code is `§`(Alt + 21) in this section.
+## Check
+with enabling these checks, the plugin will auto check and warn when an operator joins the server.  
+Since plugin checks for any enchantment which is not installed, there is a blacklist for enchantments you don't want to install.  
+By adding any enchantment to this list, The plugin ignores that and you won't receive any reminder for new enchantment for that plugin
 ## Debug
 This is only for developing purposes, But you can use it to debug your problem and help support.
 ### Enable
@@ -44,6 +48,12 @@ This section will group items to use them in enchantments config files.
 ######################################################################
 
 Prefix: AGMEnchants
+
+Check:
+  Enchantments: true
+  Updates: true
+
+  BlacklistedEnchantments: []
 
 Debug:
   Enable: false
