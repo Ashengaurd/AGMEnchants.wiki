@@ -7,6 +7,9 @@ Access to all enchantments through one of the following methods:
 > Note: You can configure all enchantments in the config folder
 >       You can find config files in `plugins/AGMEnchants/Enchants/config`
 
+## List
+[Toxic](#Toxic) --- [BeHeading](#BeHeading) --- [ShadowStrike](#ShadowStrike) --- [Lifesteal](#Lifesteal) --- [Slimeness](#Slimeness) --- [Headshot](#Headshot)
+
 ### Toxic
 Chance to poison opponent on hit.  
 Applicable on **SWORDS** and **AXES**  
