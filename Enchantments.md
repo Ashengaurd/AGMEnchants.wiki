@@ -31,9 +31,9 @@ Chance to poison opponent on hit.
 Applicable on **[SWORDS](#Swords)** and **[AXES](#Axes)**  
 Conflict list:  
 * Fire aspect  
-* [Shadow Strike](#Shadow Strike)  
+* [Shadow Strike](#Shadow-Strike)  
 * [Slimeness](#Slimeness)  
-* [Heavy Axe](#Heavy Axe)  
+* [Heavy Axe](#Heavy-Axe)  
 > Made by Ashenguard#9043  
 [[Back to list](#List)]
 
@@ -52,7 +52,7 @@ Conflict list:
 * Fire aspect  
 * [Toxic](#Toxic)  
 * [Slimeness](#Slimeness)  
-* [Heavy Axe](#Heavy Axe)  
+* [Heavy Axe](#Heavy-Axe)  
 > Made by Ashenguard#9043  
 [[Back to list](#List)]
 
@@ -70,9 +70,9 @@ Chance to slow the opponent.
 Applicable on **[SWORDS](#Swords)**  
 Conflict list:  
 * Fire aspect  
-* [Shadow Strike](#Shadow Strike)  
+* [Shadow Strike](#Shadow-Strike)  
 * [Toxic](#Toxic)  
-* [Heavy Axe](#Heavy Axe)  
+* [Heavy Axe](#Heavy-Axe)  
 > Made by Ashenguard#9043  
 [[Back to list](#List)]
 
