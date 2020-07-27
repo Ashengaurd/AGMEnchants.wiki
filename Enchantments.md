@@ -1,11 +1,11 @@
 # Enchantments
 Access to all enchantments through one of the following methods:  
 
-* Joining our [Discord server](https://discord.gg/6exsySK)  
+* Joining our [Discord server](https://discord.gg/6exsySK) **Work in progress**  
 * Using this [link](http://adfoc.us/49724475438484) and access the enchants folder on Mega.nz  
 
-> Note: You can configure all enchantments in the config folder
->       You can find config files in `plugins/AGMEnchants/Enchants/config`
+> You can configure all enchantments in the config folder
+> You can find config files in `plugins/AGMEnchants/Enchants/config`
 
 ## List
 [[Toxic](#Toxic)] --- [[Beheading](#Beheading)] --- [[ShadowStrike](#Shadow-Strike)] --- [[Lifesteal](#Lifesteal)] --- [[Slimeness](#Slimeness)] --- [[Headshot](#Headshot)] --- [[Heavy Axe](#Heavy-Axe)]
