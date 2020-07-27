@@ -8,14 +8,14 @@ Access to all enchantments through one of the following methods:
 >       You can find config files in `plugins/AGMEnchants/Enchants/config`
 
 ## List
-[[Toxic](#Toxic)] --- [[Beheading](#Beheading)] --- [[ShadowStrike](#Shadow-Strike)] --- [[Lifesteal](#Lifesteal)] --- [[Slimeness](#Slimeness)] --- [[Headshot](#Headshot)]
+[[Toxic](#Toxic)] --- [[Beheading](#Beheading)] --- [[ShadowStrike](#Shadow-Strike)] --- [[Lifesteal](#Lifesteal)] --- [[Slimeness](#Slimeness)] --- [[Headshot](#Headshot)] --- [[Heavy Axe](#Heavy-Axe)]
 
 ## Item Sorted
 ### Swords
 [[Toxic](#Toxic)] --- [[ShadowStrike](#Shadow-Strike)] --- [[Lifesteal](#Lifesteal)] --- [[Slimeness](#Slimeness)]
 
 ### Axes
-[[Toxic](#Toxic)] --- [[Beheading](#Bheading)]
+[[Toxic](#Toxic)] --- [[Beheading](#Bheading)] --- [[Heavy Axe](#Heavy-Axe)]
 
 ### Bows
 [[Headshot](#Headshot)]
@@ -80,5 +80,17 @@ Conflict list:
 Version: 2.0  
 Chance to deal critical damage to the opponent.   
 Applicable on **[BOWS](#Bows)** and **[CROSSBOWS](#Crossbows)**
+> Made by Ashenguard#9043  
+[[Back to list](#List)]
+
+### Heavy Axe
+Version: 1.0  
+Chance to deal critical damage and give nausea to the opponent.  
+Applicable on **[AXES](#Axes)**  
+Conflict list:  
+* Fire aspect  
+* [Shadow Strike](#Shadow-Strike)  
+* [Toxic](#Toxic)  
+* [Slimeness](#Slimeness)  
 > Made by Ashenguard#9043  
 [[Back to list](#List)]
