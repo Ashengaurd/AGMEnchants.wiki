@@ -8,41 +8,77 @@ Access to all enchantments through one of the following methods:
 >       You can find config files in `plugins/AGMEnchants/Enchants/config`
 
 ## List
-[[Toxic](#Toxic)] --- [[BeHeading](#BeHeading)] --- [[ShadowStrike](#ShadowStrike)] --- [[Lifesteal](#Lifesteal)] --- [[Slimeness](#Slimeness)] --- [[Headshot](#Headshot)]
+[[Toxic](#Toxic)] --- [[Beheading](#Beheading)] --- [[ShadowStrike](#ShadowStrike)] --- [[Lifesteal](#Lifesteal)] --- [[Slimeness](#Slimeness)] --- [[Headshot](#Headshot)]
+
+## Item Sorted
+### Swords
+[[Toxic](#Toxic)] --- [[ShadowStrike](#Shadow Strike)] --- [[Lifesteal](#Lifesteal)] --- [[Slimeness](#Slimeness)]
+
+### Axes
+[[Toxic](#Toxic)] --- [[Beheading](#Bheading)]
+
+### Bows
+[[Headshot](#Headshot)]
+
+### Crossbows
+[[Headshot](#Headshot)]
+
+***
 
 ### Toxic
+Version: 2.0
 Chance to poison opponent on hit.  
-Applicable on **SWORDS** and **AXES**  
+Applicable on **[SWORDS](#Swords)** and **[AXES](#Axes)**  
+Conflict list:  
+* Fire aspect  
+* [Shadow Strike](#Shadow Strike)  
+* [Slimeness](#Slimeness)  
+* [Heavy Axe](#Heavy Axe)  
 > Made by Ashenguard#9043  
 [[Back to list](#List)]
 
-### BeHeading
+### Beheading
+Version: 2.0
 Chance to cut opponent head upon death.  
-Applicable on **AXES**  
+Applicable on **[AXES](#Axes)**  
 > Made by Ashenguard#9043  
 [[Back to list](#List)]
 
-### ShadowStrike
+### Shadow Strike
+Version: 2.0
 Chance to give blindness to the opponent on hit.  
-Applicable on **SWORDS**
+Applicable on **[SWORDS](#Swords)**  
+Conflict list:  
+* Fire aspect  
+* [Toxic](#Toxic)  
+* [Slimeness](#Slimeness)  
+* [Heavy Axe](#Heavy Axe)  
 > Made by Ashenguard#9043  
 [[Back to list](#List)]
 
 ### LifeSteal
+Version: 2.0
 Chance to heal the player for an amount of damage dealt on hit.  
-This enchantment won't heal when fighting by Zombies and Skeletons.  
-Applicable on **SWORDS**
+This enchantment won't heal when fighting by *Zombies* and *Skeletons*.  
+Applicable on **[SWORDS](#Swords)**
 > Made by Ashenguard#9043  
 [[Back to list](#List)]
 
 ### Slimeness
+Version: 2.0
 Chance to slow the opponent.  
-Applicable on **SWORDS**
+Applicable on **[SWORDS](#Swords)**  
+Conflict list:  
+* Fire aspect  
+* [Shadow Strike](#Shadow Strike)  
+* [Toxic](#Toxic)  
+* [Heavy Axe](#Heavy Axe)  
 > Made by Ashenguard#9043  
 [[Back to list](#List)]
 
 ### Headshot
+Version: 2.0
 Chance to deal critical damage to the opponent.   
-Applicable on **BOWS** and **CROSSBOWS**
+Applicable on **[BOWS](#Bows)** and **[CROSSBOWS](#Crossbows)**
 > Made by Ashenguard#9043  
 [[Back to list](#List)]
