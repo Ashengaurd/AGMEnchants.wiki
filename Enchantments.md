@@ -8,11 +8,11 @@ Access to all enchantments through one of the following methods:
 >       You can find config files in `plugins/AGMEnchants/Enchants/config`
 
 ## List
-[[Toxic](#Toxic)] --- [[Beheading](#Beheading)] --- [[ShadowStrike](#ShadowStrike)] --- [[Lifesteal](#Lifesteal)] --- [[Slimeness](#Slimeness)] --- [[Headshot](#Headshot)]
+[[Toxic](#Toxic)] --- [[Beheading](#Beheading)] --- [[ShadowStrike](#Shadow-Strike)] --- [[Lifesteal](#Lifesteal)] --- [[Slimeness](#Slimeness)] --- [[Headshot](#Headshot)]
 
 ## Item Sorted
 ### Swords
-[[Toxic](#Toxic)] --- [[ShadowStrike](#Shadow Strike)] --- [[Lifesteal](#Lifesteal)] --- [[Slimeness](#Slimeness)]
+[[Toxic](#Toxic)] --- [[ShadowStrike](#Shadow-Strike)] --- [[Lifesteal](#Lifesteal)] --- [[Slimeness](#Slimeness)]
 
 ### Axes
 [[Toxic](#Toxic)] --- [[Beheading](#Bheading)]
