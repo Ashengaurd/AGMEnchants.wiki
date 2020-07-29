@@ -21,7 +21,7 @@ Access to all enchantments through one of the following methods:
 [[Headshot](#Headshot)] --- [[Ender Shot](#Ender-Shot)] --- [[Explosive Shot](#Explosive-Shot)]
 
 ### Crossbows
-[[Headshot](#Headshot)]
+[[Headshot](#Headshot)] --- [[Ender Shot](#Ender-Shot)] --- [[Explosive Shot](#Explosive-Shot)]
 
 ***
 
