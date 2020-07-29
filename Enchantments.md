@@ -99,21 +99,21 @@ Conflict list:
 Version: 1.0  
 If the arrow hits the ground, It will teleport you there.
 If the arrow hits an entity, It will teleport the entity in front of you.  
-**Consumes Ender Pearl per shot**
+**Consumes Ender Pearl per shot**  
+Applicable on **[BOWS](#Bows)** and **[CROSSBOWS](#Crossbows)**  
 Conflict list:  
 * Flame  
 * [Explosive Shot](#Explosive-Shot)  
-Applicable on **[BOWS](#Bows)** and **[CROSSBOWS](#Crossbows)**
 > Made by Ashenguard#9043  
 [[Back to list](#List)]
 
 ### Ender Shot
 Version: 1.0  
 Arrow will explode on hit.   
-**Consumes TNT per shot**
+**Consumes TNT per shot**  
+Applicable on **[BOWS](#Bows)** and **[CROSSBOWS](#Crossbows)**
 Conflict list:  
 * Flame  
 * [Ender Shot](#Ender-Shot)  
-Applicable on **[BOWS](#Bows)** and **[CROSSBOWS](#Crossbows)**
 > Made by Ashenguard#9043  
 [[Back to list](#List)]
