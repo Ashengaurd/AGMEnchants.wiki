@@ -107,7 +107,7 @@ Conflict list:
 > Made by Ashenguard#9043  
 [[Back to list](#List)]
 
-### Ender Shot
+### Explosive Shot
 Version: 1.0  
 Arrow will explode on hit.   
 **Consumes TNT per shot**  
