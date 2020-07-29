@@ -8,7 +8,7 @@ Access to all enchantments through one of the following methods:
 > You can find config files in `plugins/AGMEnchants/Enchants/config`
 
 ## List
-[[Toxic](#Toxic)] --- [[Beheading](#Beheading)] --- [[ShadowStrike](#Shadow-Strike)] --- [[Lifesteal](#Lifesteal)] --- [[Slimeness](#Slimeness)] --- [[Headshot](#Headshot)] --- [[Heavy Axe](#Heavy-Axe)]
+[[Toxic](#Toxic)] --- [[Beheading](#Beheading)] --- [[ShadowStrike](#Shadow-Strike)] --- [[Lifesteal](#Lifesteal)] --- [[Slimeness](#Slimeness)] --- [[Headshot](#Headshot)] --- [[Heavy Axe](#Heavy-Axe)] --- [[Ender Shot](#Ender-Shot)] --- [[Explosive Shot](#Explosive-Shot)]
 
 ## Item Sorted
 ### Swords
@@ -18,7 +18,7 @@ Access to all enchantments through one of the following methods:
 [[Toxic](#Toxic)] --- [[Beheading](#Bheading)] --- [[Heavy Axe](#Heavy-Axe)]
 
 ### Bows
-[[Headshot](#Headshot)]
+[[Headshot](#Headshot)] --- [[Ender Shot](#Ender-Shot)] --- [[Explosive Shot](#Explosive-Shot)]
 
 ### Crossbows
 [[Headshot](#Headshot)]
@@ -92,5 +92,28 @@ Conflict list:
 * [Shadow Strike](#Shadow-Strike)  
 * [Toxic](#Toxic)  
 * [Slimeness](#Slimeness)  
+> Made by Ashenguard#9043  
+[[Back to list](#List)]
+
+### Ender Shot
+Version: 1.0  
+If the arrow hits the ground, It will teleport you there.
+If the arrow hits an entity, It will teleport the entity in front of you.  
+**Consumes Ender Pearl per shot**
+Conflict list:  
+* Flame  
+* [Explosive Shot](#Explosive-Shot)  
+Applicable on **[BOWS](#Bows)** and **[CROSSBOWS](#Crossbows)**
+> Made by Ashenguard#9043  
+[[Back to list](#List)]
+
+### Ender Shot
+Version: 1.0  
+Arrow will explode on hit.   
+**Consumes TNT per shot**
+Conflict list:  
+* Flame  
+* [Ender Shot](#Ender-Shot)  
+Applicable on **[BOWS](#Bows)** and **[CROSSBOWS](#Crossbows)**
 > Made by Ashenguard#9043  
 [[Back to list](#List)]
