@@ -1,5 +1,6 @@
 # Installation
 ## Requirements
+Requirements are supposed to be installed on the server to plugin get loaded. Requirements usually contain API and resources that the plugin needs
 * [AGMCore](https://www.spigotmc.org/resources/83245)
 ## Dependencies
 Dependencies are not required to install, But installing the following plugins allows to this plugin works better.
