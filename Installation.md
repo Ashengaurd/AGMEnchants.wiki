@@ -1,8 +1,8 @@
 # Installation
 ## Requirements
-There is no requirement for this plugin
+* [AGMCore](https://www.spigotmc.org/resources/83245)
 ## Dependencies
-Dependencies are not required to install, But with installing the following plugins you can enable more features from this plugin
+Dependencies are not required to install, But installing the following plugins allows to this plugin works better.
 * [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)
 ## Install Plugin
 Follow these steps to plugin works.
@@ -10,5 +10,5 @@ Follow these steps to plugin works.
 2. Drag & Drop plugin to the server plugins folder.
 3. Restart/Reload your server.
 4. Check all configs and modify them.
-5. Download all enchantments you like from our discord server or provided links.  
+5. Download all enchantments you like and save them in the `Enchants` folder. You can find this folder under the plugin's folder.  
 6. Restart/Reload your server to load all configs and enchantments.
