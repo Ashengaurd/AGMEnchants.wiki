@@ -88,7 +88,7 @@ Applicable on **[BOWS](#Bows)** and **[CROSSBOWS](#Crossbows)**
 [[Back to list](#List)]
 
 ### Nauseous
-Version: 2.0  
+Version: 3.0  
 Chance to deal critical damage and give nausea to the opponent.  
 Applicable on **[AXES](#Axes)**  
 Conflict list:  
