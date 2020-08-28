@@ -26,7 +26,8 @@ Allows plugin **Debug** messages in-game.
 ## ItemsList
 This section will group items to use them in enchantments config files.
 # Default Config
-```YAML######################################################################
+```YAML
+######################################################################
 #   ______    _________________________     ______          ______   #
 #  |      \   \                        |   |      \        /      |  #
 #  |       \   \    ___________________|   |       \      /       |  #
@@ -48,7 +49,6 @@ This section will group items to use them in enchantments config files.
 ######################################################################
 
 Prefix: AGMEnchants
-
 Check:
   Enchantments: true
   Updates: true
@@ -96,7 +96,7 @@ ItemsList:
     - GOLD_SHOVEL
     - STONE_SHOVEL
     - WOODEN_SHOVEL
-  ARMORES:
+  ARMORS:
     - NETHERITE_HELMET
     - NETHERITE_CHESTPLATE
     - NETHERITE_LEGGINGS
