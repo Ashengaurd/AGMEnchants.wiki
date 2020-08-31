@@ -3,6 +3,7 @@ Access to all enchantments through one of the following methods:
 
 * Joining our [Discord server](https://discord.gg/6exsySK) (**Work in progress**)  
 * Using this [link](http://adfoc.us/49724475438484) and access the enchants folder on Mega.nz  
+* Premium enchantments have a seprated page that is mentioned in enchantment description
 
 > You can configure all enchantments in the config folder
 > You can find config files in `plugins/AGMEnchants/Enchants/config`
