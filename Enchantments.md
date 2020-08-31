@@ -138,8 +138,8 @@ Conflict list:
 
 ### Spawner Silker
 Version: 1.0  
-When you break a spawner, It will be dropped.
-Applicable on **[Pickaxes](#Pickaxes)**
+When you break a spawner, It will be dropped.  
+Applicable on **[Pickaxes](#Pickaxes)**  
 Reqiurement list:  
-* Silk touch 
+* Silk touch  
 [[Back to list](#List)]
