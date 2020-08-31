@@ -12,7 +12,7 @@ Access to all enchantments through one of the following methods:
 
 ## Item Sorted
 ### Equipments
-Tools, Weapons and Armors
+Tools, Weapons and Armors  
 [[Soulbound](#Soulbound)]
 
 ### Swords
