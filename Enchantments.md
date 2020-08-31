@@ -28,7 +28,7 @@ Tools, Weapons and Armors
 [[Critical Shot](#Critical-Shot)] --- [[Ender Shot](#Ender-Shot)] --- [[Explosive Shot](#Explosive-Shot)]
 
 ### Pickaxes
-[[Spawner Siker](#Spawner-Silker)]
+[[Spawner Silker](#Spawner-Silker)]
 
 ***
 
