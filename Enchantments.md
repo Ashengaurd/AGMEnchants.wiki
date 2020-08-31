@@ -142,4 +142,5 @@ When you break a spawner, It will be dropped.
 Applicable on **[Pickaxes](#Pickaxes)**  
 Reqiurement list:  
 * Silk touch  
+> Made by Ashenguard#9043  
 [[Back to list](#List)]
