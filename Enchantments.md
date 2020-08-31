@@ -8,7 +8,7 @@ Access to all enchantments through one of the following methods:
 > You can find config files in `plugins/AGMEnchants/Enchants/config`
 
 ## List
-[[Toxic](#Toxic)] --- [[Beheading](#Beheading)] --- [[ShadowStrike](#Shadow-Strike)] --- [[Lifesteal](#Lifesteal)] --- [[Slimeness](#Slimeness)] --- [[Headshot](#Headshot)] --- [[Nauseous](#Nauseous)] --- [[Ender Shot](#Ender-Shot)] --- [[Explosive Shot](#Explosive-Shot)] --- [[Soulbound](#Soulbound)]
+[[Toxic](#Toxic)] --- [[Beheading](#Beheading)] --- [[ShadowStrike](#Shadow-Strike)] --- [[Lifesteal](#Lifesteal)] --- [[Slimeness](#Slimeness)] --- [[Headshot](#Headshot)] --- [[Nauseous](#Nauseous)] --- [[Ender Shot](#Ender-Shot)] --- [[Explosive Shot](#Explosive-Shot)] --- [[Soulbound](#Soulbound)] --- [[Spawner Siker](#Spawner-Silker)]
 
 ## Item Sorted
 ### Equipments
@@ -26,6 +26,9 @@ Tools, Weapons and Armors
 
 ### Crossbows
 [[Critical Shot](#Critical-Shot)] --- [[Ender Shot](#Ender-Shot)] --- [[Explosive Shot](#Explosive-Shot)]
+
+### Pickaxes
+[[Spawner Siker](#Spawner-Silker)]
 
 ***
 
@@ -131,4 +134,12 @@ Conflict list:
 * Curse of vanishing
 * Mending  
 > Made by Ashenguard#9043  
+[[Back to list](#List)]
+
+### Spawner Silker
+Version: 1.0  
+When you break a spawner, It will be dropped.
+Applicable on **[Pickaxes](#Pickaxes)**
+Reqiurement list:  
+* Silk touch 
 [[Back to list](#List)]
