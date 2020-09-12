@@ -3,17 +3,17 @@ Access to all enchantments through one of the following methods:
 
 * Joining our [Discord server](https://discord.gg/6exsySK) (**Work in progress**)  
 * Using this [link](http://adfoc.us/49724475438484) and access the enchants folder on Mega.nz  
-* Premium enchantments have a seprated page that is mentioned in enchantment description
+* Premium enchantments have a separated page that is mentioned in the enchantment description
 
 > You can configure all enchantments in the config folder
 > You can find config files in `plugins/AGMEnchants/Enchants/config`
 
 ## List
-[[Toxic](#Toxic)] --- [[Beheading](#Beheading)] --- [[ShadowStrike](#Shadow-Strike)] --- [[Lifesteal](#Lifesteal)] --- [[Slimeness](#Slimeness)] --- [[Headshot](#Headshot)] --- [[Nauseous](#Nauseous)] --- [[Ender Shot](#Ender-Shot)] --- [[Explosive Shot](#Explosive-Shot)] --- [[Soulbound](#Soulbound)] --- [[Spawner Siker](#Spawner-Silker)]
+[[Toxic](#Toxic)] --- [[Beheading](#Beheading)] --- [[ShadowStrike](#Shadow-Strike)] --- [[Lifesteal](#Lifesteal)] --- [[Slimeness](#Slimeness)] --- [[Headshot](#Headshot)] --- [[Nauseous](#Nauseous)] --- [[Ender Shot](#Ender-Shot)] --- [[Explosive Shot](#Explosive-Shot)] --- [[Soulbound](#Soulbound)] --- [[Spawner Siker](#Spawner-Silker)] --- [[Replanter](#Replanter)] --- [[Molten](#Molten)]
 
 ## Item Sorted
 ### Equipments
-Tools, Weapons and Armors  
+Tools, Weapons, and Armors  
 [[Soulbound](#Soulbound)]
 
 ### Swords
@@ -21,6 +21,9 @@ Tools, Weapons and Armors
 
 ### Axes
 [[Toxic](#Toxic)] --- [[Beheading](#Bheading)] --- [[Nauseous](#Nauseous)]
+
+### Hoes
+[[Replanter](#Replanter)]
 
 ### Bows
 [[Critical Shot](#Critical-Shot)] --- [[Ender Shot](#Ender-Shot)] --- [[Explosive Shot](#Explosive-Shot)]
@@ -30,6 +33,9 @@ Tools, Weapons and Armors
 
 ### Pickaxes
 [[Spawner Silker](#Spawner-Silker)]
+
+### Chestplates
+[[Molten](#Molten)]
 
 ***
 
@@ -127,7 +133,7 @@ Conflict list:
 [[Back to list](#List)]
 
 ### Soulbound
-Version: 3.0  
+Version: 3.1  
 On death, the item will remain in your inventory.  
 Enchantment will weaken each time you die until be removed.  
 Applicable on **[Equipments](#Equipments)**
@@ -141,7 +147,22 @@ Conflict list:
 Version: 1.0  
 When you break a spawner, It will be dropped.  
 Applicable on **[Pickaxes](#Pickaxes)**  
-Reqiurement list:  
+Requirement list:  
 * Silk touch  
+> Made by Ashenguard#9043  
+[[Back to list](#List)]
+
+### Replanter
+Version: 1.0  
+A chance to replant the crop when you harvest it.  
+Requires the seed in your inventory
+Applicable on **[Diamond Hoe](#Hoes)**  
+> Made by Ashenguard#9043  
+[[Back to list](#List)]
+
+### Molten
+Version: 1.0  
+Will set the opponent on fire when they hit you.  
+Applicable on **[Chestplates](#Chestplates)**  
 > Made by Ashenguard#9043  
 [[Back to list](#List)]
