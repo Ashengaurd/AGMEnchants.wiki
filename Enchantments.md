@@ -9,7 +9,7 @@ Access to all enchantments through one of the following methods:
 > You can find config files in `plugins/AGMEnchants/Enchants/config`
 
 ## List
-[[Toxic](#Toxic)] --- [[Beheading](#Beheading)] --- [[ShadowStrike](#Shadow-Strike)] --- [[Lifesteal](#Lifesteal)] --- [[Slimeness](#Slimeness)] --- [[Headshot](#Headshot)] --- [[Nauseous](#Nauseous)] --- [[Ender Shot](#Ender-Shot)] --- [[Explosive Shot](#Explosive-Shot)] --- [[Soulbound](#Soulbound)] --- [[Spawner Siker](#Spawner-Silker)] --- [[Replanter](#Replanter)] --- [[Molten](#Molten)]
+[[Toxic](#Toxic)] --- [[Beheading](#Beheading)] --- [[ShadowStrike](#Shadow-Strike)] --- [[Lifesteal](#Lifesteal)] --- [[Slimeness](#Slimeness)] --- [[Headshot](#Headshot)] --- [[Nauseous](#Nauseous)] --- [[Ender Shot](#Ender-Shot)] --- [[Explosive Shot](#Explosive-Shot)] --- [[Soulbound](#Soulbound)] --- [[Spawner Siker](#Spawner-Silker)] --- [[Replanter](#Replanter)] --- [[Molten](#Molten)] --- [[Death Escaper](#Death-Escaper)]
 
 ## Item Sorted
 ### Equipments
@@ -35,7 +35,7 @@ Tools, Weapons, and Armors
 [[Spawner Silker](#Spawner-Silker)]
 
 ### Chestplates
-[[Molten](#Molten)]
+[[Molten](#Molten)] --- [[Death Escaper](#Death-Escaper)]
 
 ***
 
@@ -163,6 +163,16 @@ Applicable on **[Diamond Hoe](#Hoes)**
 ### Molten
 Version: 1.0  
 Will set the opponent on fire when they hit you.  
+Applicable on **[Chestplates](#Chestplates)**  
+> Made by Ashenguard#9043  
+[[Back to list](#List)]
+
+### Death Escaper
+Version: 1.0  
+If you die in a battle, You will be given a new chance to run.  
+While you have Speed, Invisibility, and Invulnerability and you can just run.  
+* This enchantment has only one use no matter which level is it.  
+* This enchantment will shatter your armors to the last durability.
 Applicable on **[Chestplates](#Chestplates)**  
 > Made by Ashenguard#9043  
 [[Back to list](#List)]
