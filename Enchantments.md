@@ -2,7 +2,7 @@
 Access to all enchantments through one of the following methods:  
 
 * Using this [link](http://adfoc.us/49724475438484) and access the enchants folder on Mega.nz. You can download all of them at once except premium ones.  
-* Use enchantments pages on spigot added by one of our team members (Each enchantment has linked to it's page)
+* Use enchantments pages on spigot added by one of our team members (Each enchantment has linked to its page)
 
 > You can configure all enchantments in the config folder
 > You can find config files in `plugins/AGMEnchants/Enchants/config`
