@@ -1,4 +1,4 @@
 <a href="https://github.com/Ashengaurd/AGMEnchants/wiki"><img src="https://img.techpowerup.org/200722/wiki.png" width=250px/></a>
 <a href="https://www.spigotmc.org/resources/81800/"><img src="https://img.techpowerup.org/200722/spigot.png" width=250px/></a>
 <a href="https://dicord.gg/6exsySK"><img src="https://img.techpowerup.org/200722/discord.png" width=250px/></a><br>
-<img src="https://api.ashenguard.repl.co/api/yml?url=https://raw.githubusercontent.com/Ashengaurd/AGMEnchants/master/Info.yml&path=Enchantments.Total&script=highlight-anim-logo&font=alfa+slab+one&prefix=Available+Enchantments:" width=750px/>
+<img src="https://api.ashenguard.repl.co/api/yml?url=https://raw.githubusercontent.com/Ashengaurd/AGMEnchants/master/Info.yml&path=Enchantments.Total&script=highlight-anim-logo&font=alfa+slab+one&prefix=Available+Enchantments" width=750px/>
