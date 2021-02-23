@@ -1,3 +1,4 @@
+![](https://www.spigotmc.org/data/resource_icons/81/81800.jpg?1595427342)
 # Contents
 * [Home](https://github.com/Ashengaurd/AGMEnchants/wiki)
 ## Setup
@@ -8,7 +9,4 @@
 ## Others
 * [Commands](https://github.com/Ashengaurd/AGMEnchants/wiki/Commands)
 * [Permissions](https://github.com/Ashengaurd/AGMEnchants/wiki/Permissions)
-* [Enchantments](https://github.com/Ashengaurd/AGMEnchants/wiki/Enchantments)
-
-![](https://img.shields.io/badge/dynamic/yaml?color=red&label=Version&query=Version&url=https%3A%2F%2Fraw.githubusercontent.com%2FAshengaurd%2FAGMEnchants%2Fmaster%2FInfo.yml)  
-![](https://img.shields.io/badge/dynamic/yaml?color=blue&label=Total+Enchantments&query=Enchantments.Total&url=https%3A%2F%2Fraw.githubusercontent.com%2FAshengaurd%2FAGMEnchants%2Fmaster%2FInfo.yml)  
+* [Enchantments & Runes](https://github.com/Ashengaurd/AGMEnchants/wiki/Enchantments-&-Runes)
