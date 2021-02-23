@@ -1,4 +1,10 @@
-<a href="https://github.com/Ashengaurd/AGMEnchants/wiki"><img src="https://img.techpowerup.org/200722/wiki.png" width=250px/></a>
-<a href="https://www.spigotmc.org/resources/81800/"><img src="https://img.techpowerup.org/200722/spigot.png" width=250px/></a>
-<a href="https://dicord.gg/6exsySK"><img src="https://img.techpowerup.org/200722/discord.png" width=250px/></a><br>
-<img src="https://api.ashenguard.repl.co/api/yml?url=https://raw.githubusercontent.com/Ashengaurd/AGMEnchants/master/Info.yml&path=Enchantments.Total&script=highlight-anim-logo&font=alfa+slab+one&prefix=Available+Enchantments" width=750px/>
+![](https://agmdev.xyz/api/imagetext/runner-logo/raw?text=AGMEnchants+4.0&bgr=0&color=blue)   
+Spigot page: https://www.spigotmc.org/resources/83245/   
+Website: https://agmdev.xyz/   
+Patreon: https://patreon.agmdev.xyz/   
+Discord: https://discord.agmdev.xyz/   
+
+![](https://img.shields.io/static/v1?label=Version&message=2.0&color=red&style=plastic)
+![](https://img.shields.io/badge/dynamic/json?url=https://api.spiget.org/v2/resources/81800&label=Downloads&query=downloads&color=ff0000&style=plastic)
+![](https://img.shields.io/badge/dynamic/json?url=https://api.spiget.org/v2/resources/81800&label=Rates&query=rating.count&color=blue&style=plastic)
+![](https://img.shields.io/badge/dynamic/json?url=https://api.spiget.org/v2/resources/81800&label=Average+rating&query=rating.average&color=green&style=plastic)
