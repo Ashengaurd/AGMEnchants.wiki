@@ -1,19 +1,15 @@
-# AGMEnchants
-Welcome to the AGMEnchants wiki page. Here you can find all instructions, information, and methods that you can use to install and customize the AGMEnchants to best fit your server.
-
-## More about this plugin.
-This plugin allows you to add more vanilla enchantments to your server.  
-This plugin has no built-in enchantment, You need to download any enchantment you like from the provided page and install them on this plugin.    
-All enchantments are also downloadable on separate pages made on spigot by one of our members on his spigot page.  
-We also have a [MEGA.nz](http://adfoc.us/49724475438484) page to allow you to download all enchantments. But we recommend the spigot pages.  
-You can also request new enchantments through our discord server.  
-
-Enchantments will affect your server as they are the vanilla enchantments. Since books are not added to the server creative menu, There is a menu accessible by the `/customenchantments` command. 
+![](https://agmdev.xyz/api/imagetext/runner-logo/raw?text=AGMEnchants+4.0&bgr=0&color=blue)   
+This plugin allows you to add more enchantments to your server as well as handling all vanilla enchantments and adding some rune items.  
+Enchantments and rune items can be downloaded separately, Select what you like among them and install them on this plugin.    
+To request more enchantments please join our discord server and share your ideas and if it was possible we will add them.
+You can download the plugin from [here](https://www.spigotmc.org/resources/81800/).
 
 ## IMPORTANT
 * This plugin has no built-in shop.   
 * This plugin may not be compatible with other plugins. We can not check every plugin on the spigot to see if something goes wrong. If you found any incompatible let us know and we will try our best to fix it in a future update.  
 * This plugin __seems__ to be not functional with custom GUI plugins. We may make a custom GUI to be compatible.  
   
-## Enchantments
-You can find the full enchantments list on this [Page](https://github.com/Ashengaurd/AGMEnchants/wiki/Enchantments)
+## Enchantments & Runes
+You can see the list of enchants and runes from the following links.
+* [Enchants](https://github.com/Ashengaurd/AGMEnchants/blob/master/Enchants.md)
+* [Runes](https://github.com/Ashengaurd/AGMEnchants/blob/master/Runes.md)
