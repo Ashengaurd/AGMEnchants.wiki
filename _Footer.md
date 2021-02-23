@@ -1,5 +1,5 @@
 ![](https://agmdev.xyz/api/imagetext/runner-logo/raw?text=AGMEnchants+4.0&bgr=0&color=blue)   
-Spigot page: https://www.spigotmc.org/resources/83245/   
+Spigot page: https://www.spigotmc.org/resources/81800/   
 Website: https://agmdev.xyz/   
 Patreon: https://patreon.agmdev.xyz/   
 Discord: https://discord.agmdev.xyz/   
