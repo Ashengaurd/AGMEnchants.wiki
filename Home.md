@@ -1,7 +1,7 @@
 ![](https://agmdev.xyz/api/imagetext/runner-logo/raw?text=AGMEnchants+4.0&bgr=0&color=blue)   
 This plugin allows you to add more enchantments to your server as well as handling all vanilla enchantments and adding some rune items.  
 Enchantments and rune items can be downloaded separately, Select what you like among them and install them on this plugin.    
-To request more enchantments please join our discord server and share your ideas and if it was possible we will add them.
+To request more enchantments please join our discord server and share your ideas and if it was possible we will add them.  
 You can download the plugin from [here](https://www.spigotmc.org/resources/81800/).
 
 ## IMPORTANT
