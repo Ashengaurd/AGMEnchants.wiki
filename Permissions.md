@@ -1,10 +1,12 @@
-# Permissions
-This plugin has following permissions
-### `AGMEnchants.admin`
-Players with this permission allowed to grab books from CustomEnchantments GUI.
-### `AGMEnchants.Messages.Info`
-Players with this permission allowed to receive plugin console Info messages.
-### `AGMEnchants.Messages.Warning`
-Players with this permission allowed to receive plugin console Warning messages.
-### `AGMEnchants.Messages.Debug`
-Players with this permission allowed to receive plugin console Debug messages.
+### AGMEnchants.*
+All permissions related to this plugin
+### AGMEnchants.Messages.*
+All permissions related to the messenger of this plugin
+### AGMEnchants.Messages.Info
+Permission required to receive Info messages in the game.
+### AGMEnchants.Messages.Warning
+Permission required to receive Warning messages in the game.
+### AGMEnchants.Messages.Debug
+Permission required to receive Debug messages in the game.
+### AGMEnchants.admin
+Permission required to get a enchant or rune from GUI.
