@@ -1,7 +1,7 @@
 Here you can see how can install this plugin on your server.
 ## Dependencies
 These plugins are required to be installed to allow the plugin to function as best as requested.
-* [AGMCore](https://www.spigotmc.org/resources/83245) (Not work if missing)
+* [AGMCore](https://www.spigotmc.org/resources/83245) (Doesn't work if missing)
 
 ## Install Plugin
 Follow these steps to plugin works.
